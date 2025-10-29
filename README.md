@@ -1,0 +1,1 @@
+# Parameterized-GitHub-to-ADLS-Pipeline-Azure-Data-Factory-
